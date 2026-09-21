@@ -1,5 +1,5 @@
-#!/usr/bin/env node
+  #!/usr/bin/env node
 
-import { runGame } from '../src/cli.js'
+  import { game } from '../src/cli.js'
 
-runGame()
+  game()
