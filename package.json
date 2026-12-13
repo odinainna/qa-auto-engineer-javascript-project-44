@@ -1,7 +1,7 @@
 {
   "name": "@hexlet/code",
   "version": "1.0.0",
-  "description": "Проект с математическими играми, созданными с использованием JavaScript и Node.js",
+  "description": "Console brain games built with JavaScript and Node.js",
   "main": "index.js",
   "type": "module",
   "scripts": {

@@ -1,5 +1,4 @@
-  #!/usr/bin/env node
+#!/usr/bin/env node
+import greet from '../src/cli.js'
 
-  import { game } from '../src/cli.js'
-
-  game()
+greet()
